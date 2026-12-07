@@ -7,6 +7,9 @@ permalink: /
 <img src="/Images/aboutmephoto.png" alt="A photo of Kayte" style="width: 500px;">
 
 
+
+
+
 Hi I'm Kayte!
 
 I’m currently pursing my B.S in Biomedical Engineering at Northwestern University alongside an adjunct in Science in Human Culture (expected spring 2029). I focus on neural engineering, using my passion for philosophy to analyze the implications of invasive procedures and implants via neuroethics.
