@@ -12,7 +12,7 @@ permalink: /
 
 Hi I'm Kayte!
 
-I’m currently pursing my B.S in Biomedical Engineering at Northwestern University alongside an adjunct in Science in Human Culture (expected spring 2029). I focus on neural engineering, using my passion for philosophy to analyze the implications of invasive procedures and implants via neuroethics.
+I’m currently pursuing my B.S in Biomedical Engineering at Northwestern University alongside an adjunct in Science in Human Culture (expected spring 2029). I focus on neural engineering, using my passion for philosophy to analyze the implications of invasive procedures and implants via neuroethics.
 
 I  recently moved from the University of Southern California, where I was a USC Director’s Scholar, USC Progressive Degree Scholar, and USC Viterbi Engineering Scholar. 
 
